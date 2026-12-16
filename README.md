@@ -66,7 +66,7 @@ A casino-grade Blackjack game with a Hi-Lo card-counting trainer.
 
 A reference solution with API, application, core, and infrastructure layers on .NET 8, and a Next.js frontend.
 
-### 📅 [Booking Slot](https://github.com/Vinal-Vin/booking-slot) · [Live demo](https://booking-slot-one.vercel.app)
+### 📅 [Booking Slot](https://github.com/Vinal-Vin/booking-slot)
 > *Next.js · Tailwind CSS · shadcn/ui · Supabase*
 
 A meeting-slot booking system for a delegation visit, with self-service cancellation and real-time slot availability.
